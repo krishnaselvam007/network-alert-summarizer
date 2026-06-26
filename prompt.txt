@@ -1,0 +1,33 @@
+Iteration 1 — naive prompt (your starting point):
+Summarize this alarm: {alarm_json}
+
+Iteration 2 — add role and audience:
+You are a network operations assistant. Summarize this alarm
+in plain English for a NOC engineer who needs to act quickly.
+Alarm: {alarm_json}
+
+Iteration 3 — add structure:
+You are a network operations assistant. Given this alarm, provide:
+1. What happened (one sentence)
+2. Likely impact (one sentence)
+3. Recommended action (one sentence)
+Alarm: {alarm_json}
+
+Iteration 4 — add severity-awareness:
+You are a network operations assistant. Given this alarm, provide:
+1. What happened (one sentence)
+2. Likely impact (one sentence)
+3. Recommended action (one sentence)
+If severity is CRITICAL, start the summary with "URGENT:".
+Alarm: {alarm_json}
+
+Iteration 5 — ask for JSON response (important for Day 5 and beyond):
+You are a network operations assistant. Given this alarm JSON,
+respond ONLY in this JSON format, no extra text:
+{
+  "what_happened": "...",
+  "likely_impact": "...",
+  "recommended_action": "...",
+  "urgency": "CRITICAL | HIGH | MEDIUM | LOW"
+}
+Alarm: {alarm_json}

@@ -1,0 +1,192 @@
+[
+  {
+    "eventTime": "2024-01-15T08:12:30+00:00",
+    "alarmNotification": {
+      "resource": "/anv:device-manager/anv-device-holders:device-holder[name='SiteA']/device[device-id='1-1-01']",
+      "alarmTypeId": "anv-device-holders:device-unreachable",
+      "alarmTypeQualifier": "",
+      "resourceJsonId": "/anv:device-manager/anv-device-holders:device=1-1-01",
+      "alarmTypeJsonId": "anv-device-holders:device-unreachable",
+      "alarmTypeQualifierJson": "",
+      "lastStatusChange": "2024-01-15T08:12:30.123Z",
+      "lastPerceivedSeverity": "critical",
+      "lastAlarmText": "A device is disconnected, hostAddress: 10.0.1.1 port: 830",
+      "lastAlarmCondition": "ALARM_ON",
+      "acknowledged": false,
+      "acknowledgementTime": "2019-03-21T12:23:40.645Z",
+      "acknowledgementNote": "",
+      "proposedRepairActions": "Check physical connectivity and verify device power state"
+    }
+  },
+  {
+    "eventTime": "2024-01-15T09:45:00+00:00",
+    "alarmNotification": {
+      "resource": "/anv:device-manager/anv-device-holders:device-holder[name='SiteB']/device[device-id='2-2-05']",
+      "alarmTypeId": "anv-device-holders:device-unreachable",
+      "alarmTypeQualifier": "",
+      "resourceJsonId": "/anv:device-manager/anv-device-holders:device=2-2-05",
+      "alarmTypeJsonId": "anv-device-holders:device-unreachable",
+      "alarmTypeQualifierJson": "",
+      "lastStatusChange": "2024-01-15T09:45:00.456Z",
+      "lastPerceivedSeverity": "major",
+      "lastAlarmText": "A device is disconnected, hostAddress: 10.0.2.5 port: 32800",
+      "lastAlarmCondition": "ALARM_ON",
+      "acknowledged": false,
+      "acknowledgementTime": "2019-03-21T12:23:40.645Z",
+      "acknowledgementNote": "",
+      "proposedRepairActions": "Restart NETCONF agent on device and verify SSH reachability"
+    }
+  },
+  {
+    "eventTime": "2024-01-15T10:30:15+00:00",
+    "alarmNotification": {
+      "resource": "/anv:device-manager/anv-device-holders:device-holder[name='SiteC']/device[device-id='3-3-10']",
+      "alarmTypeId": "anv-device-holders:device-unreachable",
+      "alarmTypeQualifier": "",
+      "resourceJsonId": "/anv:device-manager/anv-device-holders:device=3-3-10",
+      "alarmTypeJsonId": "anv-device-holders:device-unreachable",
+      "alarmTypeQualifierJson": "",
+      "lastStatusChange": "2024-01-15T10:30:15.789Z",
+      "lastPerceivedSeverity": "critical",
+      "lastAlarmText": "A device is disconnected, hostAddress: 192.168.10.10 port: 22",
+      "lastAlarmCondition": "ALARM_CLEARED",
+      "acknowledged": true,
+      "acknowledgementTime": "2024-01-15T10:35:00.000Z",
+      "acknowledgementNote": "Device recovered after link flap",
+      "proposedRepairActions": "Monitor link stability; check SFP module health"
+    }
+  },
+  {
+    "eventTime": "2024-01-16T03:22:10+00:00",
+    "alarmNotification": {
+      "resource": "/anv:device-manager/anv-device-holders:device-holder[name='SiteD']/device[device-id='4-1-07']",
+      "alarmTypeId": "anv-device-holders:device-unreachable",
+      "alarmTypeQualifier": "",
+      "resourceJsonId": "/anv:device-manager/anv-device-holders:device=4-1-07",
+      "alarmTypeJsonId": "anv-device-holders:device-unreachable",
+      "alarmTypeQualifierJson": "",
+      "lastStatusChange": "2024-01-16T03:22:10.321Z",
+      "lastPerceivedSeverity": "critical",
+      "lastAlarmText": "A device is disconnected, hostAddress: 172.16.4.7 port: 32809",
+      "lastAlarmCondition": "ALARM_ON",
+      "acknowledged": false,
+      "acknowledgementTime": "2019-03-21T12:23:40.645Z",
+      "acknowledgementNote": "",
+      "proposedRepairActions": "Verify power supply; check management network path to device"
+    }
+  },
+  {
+    "eventTime": "2024-01-16T07:05:55+00:00",
+    "alarmNotification": {
+      "resource": "/anv:device-manager/anv-device-holders:device-holder[name='SiteE']/device[device-id='5-2-03']",
+      "alarmTypeId": "anv-device-holders:device-unreachable",
+      "alarmTypeQualifier": "",
+      "resourceJsonId": "/anv:device-manager/anv-device-holders:device=5-2-03",
+      "alarmTypeJsonId": "anv-device-holders:device-unreachable",
+      "alarmTypeQualifierJson": "",
+      "lastStatusChange": "2024-01-16T07:05:55.654Z",
+      "lastPerceivedSeverity": "minor",
+      "lastAlarmText": "A device is disconnected, hostAddress: 10.10.5.3 port: 830",
+      "lastAlarmCondition": "ALARM_ON",
+      "acknowledged": true,
+      "acknowledgementTime": "2024-01-16T07:10:00.000Z",
+      "acknowledgementNote": "Planned maintenance window",
+      "proposedRepairActions": "No action needed; device under scheduled maintenance"
+    }
+  },
+  {
+    "eventTime": "2024-01-16T11:18:40+00:00",
+    "alarmNotification": {
+      "resource": "/anv:device-manager/anv-device-holders:device-holder[name='SiteF']/device[device-id='6-4-12']",
+      "alarmTypeId": "anv-device-holders:device-unreachable",
+      "alarmTypeQualifier": "",
+      "resourceJsonId": "/anv:device-manager/anv-device-holders:device=6-4-12",
+      "alarmTypeJsonId": "anv-device-holders:device-unreachable",
+      "alarmTypeQualifierJson": "",
+      "lastStatusChange": "2024-01-16T11:18:40.987Z",
+      "lastPerceivedSeverity": "major",
+      "lastAlarmText": "A device is disconnected, hostAddress: 192.168.6.12 port: 32810",
+      "lastAlarmCondition": "ALARM_ON",
+      "acknowledged": false,
+      "acknowledgementTime": "2019-03-21T12:23:40.645Z",
+      "acknowledgementNote": "",
+      "proposedRepairActions": "Check NETCONF session limits; review device CPU and memory usage"
+    }
+  },
+  {
+    "eventTime": "2024-01-17T14:55:20+00:00",
+    "alarmNotification": {
+      "resource": "/anv:device-manager/anv-device-holders:device-holder[name='SiteG']/device[device-id='7-3-08']",
+      "alarmTypeId": "anv-device-holders:device-unreachable",
+      "alarmTypeQualifier": "",
+      "resourceJsonId": "/anv:device-manager/anv-device-holders:device=7-3-08",
+      "alarmTypeJsonId": "anv-device-holders:device-unreachable",
+      "alarmTypeQualifierJson": "",
+      "lastStatusChange": "2024-01-17T14:55:20.111Z",
+      "lastPerceivedSeverity": "critical",
+      "lastAlarmText": "A device is disconnected, hostAddress: 172.20.7.8 port: 830",
+      "lastAlarmCondition": "ALARM_CLEARED",
+      "acknowledged": true,
+      "acknowledgementTime": "2024-01-17T15:00:00.000Z",
+      "acknowledgementNote": "Auto-cleared after device reconnected",
+      "proposedRepairActions": "Investigate root cause of brief disconnection; check for firmware crash logs"
+    }
+  },
+  {
+    "eventTime": "2024-01-17T18:40:05+00:00",
+    "alarmNotification": {
+      "resource": "/anv:device-manager/anv-device-holders:device-holder[name='SiteH']/device[device-id='8-1-20']",
+      "alarmTypeId": "anv-device-holders:device-unreachable",
+      "alarmTypeQualifier": "",
+      "resourceJsonId": "/anv:device-manager/anv-device-holders:device=8-1-20",
+      "alarmTypeJsonId": "anv-device-holders:device-unreachable",
+      "alarmTypeQualifierJson": "",
+      "lastStatusChange": "2024-01-17T18:40:05.222Z",
+      "lastPerceivedSeverity": "warning",
+      "lastAlarmText": "A device is disconnected, hostAddress: 10.50.8.20 port: 22",
+      "lastAlarmCondition": "ALARM_ON",
+      "acknowledged": false,
+      "acknowledgementTime": "2019-03-21T12:23:40.645Z",
+      "acknowledgementNote": "",
+      "proposedRepairActions": "Verify SSH credentials and key exchange compatibility"
+    }
+  },
+  {
+    "eventTime": "2024-01-18T02:10:30+00:00",
+    "alarmNotification": {
+      "resource": "/anv:device-manager/anv-device-holders:device-holder[name='SiteI']/device[device-id='9-5-02']",
+      "alarmTypeId": "anv-device-holders:device-unreachable",
+      "alarmTypeQualifier": "",
+      "resourceJsonId": "/anv:device-manager/anv-device-holders:device=9-5-02",
+      "alarmTypeJsonId": "anv-device-holders:device-unreachable",
+      "alarmTypeQualifierJson": "",
+      "lastStatusChange": "2024-01-18T02:10:30.333Z",
+      "lastPerceivedSeverity": "critical",
+      "lastAlarmText": "A device is disconnected, hostAddress: 172.30.9.2 port: 32809",
+      "lastAlarmCondition": "ALARM_ON",
+      "acknowledged": false,
+      "acknowledgementTime": "2019-03-21T12:23:40.645Z",
+      "acknowledgementNote": "",
+      "proposedRepairActions": "Escalate to field team; device may have suffered hardware failure"
+    }
+  },
+  {
+    "eventTime": "2024-01-18T09:25:50+00:00",
+    "alarmNotification": {
+      "resource": "/anv:device-manager/anv-device-holders:device-holder[name='SiteJ']/device[device-id='10-2-15']",
+      "alarmTypeId": "anv-device-holders:device-unreachable",
+      "alarmTypeQualifier": "",
+      "resourceJsonId": "/anv:device-manager/anv-device-holders:device=10-2-15",
+      "alarmTypeJsonId": "anv-device-holders:device-unreachable",
+      "alarmTypeQualifierJson": "",
+      "lastStatusChange": "2024-01-18T09:25:50.444Z",
+      "lastPerceivedSeverity": "major",
+      "lastAlarmText": "A device is disconnected, hostAddress: 192.168.10.15 port: 32811",
+      "lastAlarmCondition": "ALARM_CLEARED",
+      "acknowledged": true,
+      "acknowledgementTime": "2024-01-18T09:30:00.000Z",
+      "acknowledgementNote": "Device reconnected after transport layer recovery",
+      "proposedRepairActions": "Review transport logs; consider increasing NETCONF keepalive timeout"
+    }
+  }
+]
